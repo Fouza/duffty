@@ -1,0 +1,11 @@
+import dayjs from 'dayjs';
+import relativeTime from 'dayjs/plugin/relativeTime';
+dayjs.extend(relativeTime);
+const eur = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' });
+export const money = (n) => eur.format(Number(n) || 0);
+export const fmtDate = (d) => (d ? dayjs(d).format('D MMM YYYY') : '–');
+export const fmtDateTime = (d) => (d ? dayjs(d).format('D MMM YYYY, HH:mm') : '–');
+export const ago = (d) => (d ? dayjs(d).fromNow() : '–');
+export const fullName = (a = {}) => `${a.firstName || ''} ${a.lastName || ''}`.trim();
+export const L = (field) => (field && typeof field === 'object' ? field.de || field.en || field.fr || '' : field || '');
+export const emptyL = () => ({ de: '', en: '', fr: '' });

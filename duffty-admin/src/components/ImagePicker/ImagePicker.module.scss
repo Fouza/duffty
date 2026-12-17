@@ -1,0 +1,13 @@
+@import '@styles/variables';
+.zone { border: 2px dashed #d3cec7; border-radius: 8px; padding: 18px; text-align: center; cursor: pointer; background: #fff; font-size: 13px; margin: 10px 0; &:hover { border-color: $black; } }
+.over { border-color: $black; background: #f0eee9; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; margin-top: 10px; }
+.tile { border: 2px solid transparent; padding: 0; border-radius: 6px; overflow: hidden; aspect-ratio: 1; background: #111; img { width: 100%; height: 100%; object-fit: cover; } &:hover { border-color: #999; } }
+.sel { border-color: $black; box-shadow: 0 0 0 2px $gold; }
+.preview { width: 120px; height: 80px; border-radius: 6px; background: #eee center/cover; overflow: hidden; display: grid; place-items: center; font-size: 11px; color: $muted; img { width: 100%; height: 100%; object-fit: cover; } }
+.gallery { display: flex; flex-wrap: wrap; gap: 10px; }
+.gItem { position: relative; width: 120px; height: 120px; border-radius: 6px; overflow: hidden; background: #111; img { width: 100%; height: 100%; object-fit: cover; } &:hover .gActions { opacity: 1; } }
+.main { position: absolute; top: 6px; left: 6px; background: #fff; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 3px; }
+.gActions { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: center; gap: 4px; padding: 6px; background: linear-gradient(transparent, rgba(0, 0, 0, 0.7)); opacity: 0; transition: opacity 0.2s;
+  button { border: 0; background: #fff; border-radius: 4px; width: 26px; height: 26px; font-size: 12px; &:disabled { opacity: 0.4; } } }
+.add { width: 120px; height: 120px; border: 2px dashed #d3cec7; border-radius: 6px; background: #fff; font-size: 13px; &:hover { border-color: $black; } }

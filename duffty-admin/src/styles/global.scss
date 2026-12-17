@@ -1,0 +1,22 @@
+@import './variables';
+@import 'bootstrap/scss/bootstrap';
+body { -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.01em; }
+.font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+.card { border: 1px solid $line; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03); }
+.card-header { background: #fff; border-bottom: 1px solid $line; font-weight: 700; padding: 14px 18px; }
+.card-body { padding: 18px; }
+.table { margin: 0; th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: $muted; font-weight: 700; white-space: nowrap; border-bottom-width: 1px; } td { vertical-align: middle; } }
+.table-hover tbody tr { cursor: pointer; }
+.form-label { font-weight: 600; font-size: 12.5px; margin-bottom: 4px; }
+.form-text { font-size: 12px; }
+.btn { font-weight: 600; }
+.btn-dark { background: $black; }
+.thumb { width: 44px; height: 44px; object-fit: cover; border-radius: 4px; background: #111; flex-shrink: 0; }
+.text-muted-2 { color: $muted; }
+.fs-7 { font-size: 13px; } .fs-8 { font-size: 12px; }
+.min-w-0 { min-width: 0; }
+.cursor-pointer { cursor: pointer; }
+.sticky-actions { position: sticky; bottom: 0; background: rgba(245, 244, 241, 0.95); backdrop-filter: blur(6px); border-top: 1px solid $line; padding: 12px 0; margin-top: 24px; z-index: 5; }
+.nav-tabs .nav-link { color: $muted; font-weight: 600; } .nav-tabs .nav-link.active { color: $ink; }
+@media print { .no-print { display: none !important; } body { background: #fff; } }

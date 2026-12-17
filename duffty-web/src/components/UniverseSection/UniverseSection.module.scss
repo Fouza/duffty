@@ -1,0 +1,7 @@
+@import '@styles/variables';
+.wrap { position: relative; display: grid; grid-template-columns: 54% 46%; min-height: 460px; background: linear-gradient(90deg, #f7f6f4, #ecebe8); overflow: hidden; }
+.image { background: #111 center / cover; clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%); }
+.text { padding: 56px 64px 56px 40px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  h2 { font-size: clamp(40px, 4.2vw, 58px); text-transform: uppercase; margin: 14px 0 18px; }
+  p { font-size: 17px; line-height: 1.7; max-width: 470px; margin-bottom: 30px; } }
+@include tablet-down { .wrap { grid-template-columns: 1fr; } .image { height: 320px; clip-path: none; } .text { padding: 40px 24px 48px; } }

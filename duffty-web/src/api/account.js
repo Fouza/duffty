@@ -1,0 +1,10 @@
+import { api } from './client.js';
+export const register = (body) => api.post('/account/register', body);
+export const login = (body) => api.post('/account/login', body);
+export const forgotPassword = (body) => api.post('/account/forgot', body);
+export const resetPassword = (body) => api.post('/account/reset', body);
+export const fetchMe = () => api.get('/account/me');
+export const updateMe = (body) => api.put('/account/me', body);
+export const changePassword = (body) => api.put('/account/me/password', body);
+export const fetchMyOrders = () => api.get('/account/orders');
+export const fetchMyOrder = (id) => api.get(`/account/orders/${id}`);

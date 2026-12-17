@@ -1,0 +1,6 @@
+@import '@styles/variables';
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; @include mobile { grid-template-columns: 1fr; } }
+.card { position: relative; aspect-ratio: 1 / 1.05; overflow: hidden; background: #0d0d0d; color: $white; box-shadow: $shadow;
+  &:hover .img { transform: scale(1.05); } &:hover svg { transform: translateX(6px); } }
+.img { position: absolute; inset: 0; background: center / cover; transition: transform 0.8s ease; }
+.label { position: absolute; top: 24px; left: 32px; font-size: 20px; line-height: 1.25; display: flex; align-items: flex-end; gap: 14px; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6); svg { transition: transform 0.3s; margin-bottom: 3px; } }

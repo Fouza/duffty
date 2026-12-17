@@ -1,0 +1,18 @@
+@import '@styles/variables';
+.app { display: flex; min-height: 100vh; }
+.sidebar { width: $sidebar-w; background: $black; color: #cfcbc5; position: fixed; top: 0; bottom: 0; left: 0; display: flex; flex-direction: column; overflow-y: auto; z-index: 1040; transition: transform 0.25s;
+  @include mobile { transform: translateX(-100%); } }
+.open { transform: none; }
+.brand { padding: 22px 22px 18px; color: #fff; span { font-size: 30px; letter-spacing: 3px; display: block; line-height: 1; } small { font-size: 9px; letter-spacing: 4px; color: #8f8a84; } }
+.group { padding: 8px 10px; }
+.groupLabel { font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em; color: #77726c; padding: 8px 12px 4px; }
+.link { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 6px; color: #d7d3cd; font-size: 13.5px; font-weight: 500; width: 100%; background: none; border: 0; text-align: left; text-decoration: none;
+  &:hover { background: #1c1c1c; color: #fff; } }
+.active { background: #fff !important; color: $black !important; }
+.icon { width: 18px; text-align: center; opacity: 0.85; }
+.badge { background: $gold; color: #fff; font-size: 11px; font-weight: 700; border-radius: 10px; padding: 1px 7px; }
+.foot { margin-top: auto; padding: 10px; border-top: 1px solid #222; }
+.main { flex: 1; margin-left: $sidebar-w; min-width: 0; @include mobile { margin-left: 0; } }
+.content { padding: 28px 32px 60px; max-width: 1400px; @include mobile { padding: 18px 14px 60px; } }
+.mobileBar { display: none; @include mobile { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: #fff; border-bottom: 1px solid $line; position: sticky; top: 0; z-index: 10; } }
+.backdrop { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.4); z-index: 1030; }

@@ -1,0 +1,13 @@
+@import '@styles/variables';
+.layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; > * { min-width: 0; } @include tablet-down { grid-template-columns: 1fr; } }
+.sidebar { @include tablet-down { display: none; } }
+.group { padding: 0 0 22px; margin-bottom: 22px; border-bottom: 1px solid $line;
+  h3 { font-family: $font-body; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; margin-bottom: 14px; } }
+.check { display: flex; gap: 10px; align-items: center; font-size: 14px; padding: 4px 0; cursor: pointer; input { margin: 0; } }
+.colLink { display: block; padding: 4px 0; font-size: 14px; &:hover { text-decoration: underline; } }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; button { border: 1px solid $line; background: $white; padding: 6px 12px; font-size: 13px; cursor: pointer; &:hover { border-color: $black; } } .pillOn { background: $black; color: $white; border-color: $black; } }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.filterBtn { display: none; @include tablet-down { display: inline-flex; gap: 8px; align-items: center; } }
+.sort { width: auto; min-width: 180px; @include mobile { min-width: 0; } }
+.drawerWrap { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.5); z-index: 1060; }
+.drawer { position: absolute; left: 0; top: 0; bottom: 0; width: min(360px, 90vw); background: $white; padding: 24px; overflow-y: auto; animation: fadeIn 0.2s; h2 { font-size: 28px; } }

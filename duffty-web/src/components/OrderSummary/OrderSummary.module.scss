@@ -1,0 +1,7 @@
+@import '@styles/variables';
+.wrap { border: 1px solid $line; padding: 28px; }
+.meta { display: flex; flex-wrap: wrap; gap: 32px; margin-bottom: 18px; font-size: 14px; div { display: flex; flex-direction: column; } span { color: $muted; font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; } }
+.items { list-style: none; padding: 0; margin: 0 0 24px; border-top: 1px solid $line; li { display: flex; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid $line; font-size: 14px; } img { width: 60px; height: 60px; object-fit: cover; background: #0d0d0d; } }
+.h { font-family: $font-body; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+.totals { margin: 0; > div { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 6px; } dd { margin: 0; font-weight: 600; } }
+.grand { font-size: 17px !important; border-top: 1px solid $line; padding-top: 8px; dd { font-weight: 800 !important; } }

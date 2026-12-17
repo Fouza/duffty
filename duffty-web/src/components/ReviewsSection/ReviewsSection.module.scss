@@ -1,0 +1,13 @@
+@import '@styles/variables';
+.wrap { padding: 72px 0; border-top: 1px solid $line; }
+.h { font-size: 38px; margin-bottom: 20px; }
+.score { display: flex; gap: 16px; align-items: center; margin-bottom: 20px; > span { font-family: $font-display; font-size: 64px; line-height: 1; } }
+.hist { list-style: none; padding: 0; margin: 0 0 24px;
+  button { width: 100%; display: grid; grid-template-columns: 40px 1fr 30px; gap: 10px; align-items: center; background: none; border: 0; padding: 4px 0; font-size: 13px; cursor: pointer; text-align: left; span:last-child { text-align: right; color: $muted; } } }
+.histOn { font-weight: 700; }
+.histBar { height: 6px; background: $line; div { height: 100%; background: $black; } }
+.toolbar { display: flex; gap: 16px; align-items: center; margin-bottom: 10px; }
+.review { padding: 22px 0; border-bottom: 1px solid $line; h3 { font-family: $font-body; font-size: 16px; font-weight: 700; margin: 10px 0 4px; } p { margin: 6px 0 10px; line-height: 1.65; } }
+.reply { background: $paper; padding: 12px 16px; margin-top: 12px; font-size: 14px; }
+.form { display: grid; gap: 16px; padding: 24px; background: $paper; }
+.thanks { padding: 20px; background: $paper; margin: 0; }

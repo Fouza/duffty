@@ -1,0 +1,47 @@
+# Render Blueprint for the Duffty API (Render → New → Blueprint → pick this repo)
+services:
+  - type: web
+    name: duffty-api
+    runtime: node
+    region: frankfurt          # close to German customers, GDPR-friendly
+    plan: free                 # prototype; switch to "starter" ($7/mo) for launch: free sleeps after 15 min
+    rootDir: duffty-api
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: SCHEDULER_IN_WEB
+        value: "true"
+      - key: AUTO_INDEX
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: SHOP_URL
+        sync: false
+      - key: ADMIN_URL
+        sync: false
+      - key: API_URL
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: MAIL_FROM
+        value: "Duffty Parfums <no-reply@duffty.de>"

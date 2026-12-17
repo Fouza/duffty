@@ -1,0 +1,6 @@
+@import '@styles/variables';
+.tabs { display: inline-flex; border: 1px solid $line; border-radius: 6px; overflow: hidden;
+  button { border: 0; background: #fff; font-size: 11px; font-weight: 700; padding: 3px 9px; display: inline-flex; align-items: center; gap: 4px; color: $muted; & + button { border-left: 1px solid $line; } }
+  .on { background: $black; color: #fff; } }
+.ok, .empty { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+.ok { background: #3c9a5f; } .empty { background: #e0a43a; }

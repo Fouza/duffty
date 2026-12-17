@@ -1,0 +1,7 @@
+@import '@styles/variables';
+.wrap { display: inline-flex; align-items: center; gap: 6px; }
+.stars { display: inline-flex; letter-spacing: 1px; line-height: 1; }
+.star { position: relative; color: #d6d2cc; display: inline-block;
+  &::before { content: '★'; position: absolute; inset: 0; width: var(--fill); overflow: hidden; color: $black; } }
+.btn { background: none; border: 0; padding: 0 2px; font-size: 26px; cursor: pointer; }
+.count { font-size: 13px; color: $muted; }

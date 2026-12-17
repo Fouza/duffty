@@ -1,0 +1,22 @@
+$black: #0b0b0b;
+$ink: #1d1d1f;
+$paper: #f5f4f1;
+$line: #e7e4df;
+$muted: #76716b;
+$gold: #b8925a;
+$sidebar-w: 248px;
+
+$primary: $black;
+$body-bg: $paper;
+$body-color: $ink;
+$font-family-base: 'Manrope', system-ui, sans-serif;
+$border-radius: 6px;
+$border-radius-sm: 4px;
+$border-radius-lg: 8px;
+$input-focus-border-color: $black;
+$input-focus-box-shadow: 0 0 0 0.15rem rgba(0, 0, 0, 0.12);
+$btn-focus-box-shadow: none;
+$font-size-base: 0.875rem;
+$table-cell-padding-y: 0.7rem;
+$success: #2f7a45; $danger: #b3261e; $warning: #c27c0e; $info: #2b6cb0;
+@mixin mobile { @media (max-width: 991.98px) { @content; } }

@@ -1,0 +1,5 @@
+@import '@styles/variables';
+.acc { border-top: 1px solid $line; }
+.item { border-bottom: 1px solid $line; }
+.head { width: 100%; display: flex; justify-content: space-between; align-items: center; background: none; border: 0; padding: 20px 0; font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; text-align: left; }
+.body { padding: 0 0 24px; animation: fadeIn 0.3s ease; }

@@ -1,0 +1,10 @@
+@import '@styles/variables';
+.bar { background: $black; color: $white; border-bottom: 1px solid #262626; font-size: 13px; }
+.row { display: flex; justify-content: center; height: 42px; align-items: center; }
+.item { display: flex; align-items: center; gap: 10px; padding: 0 48px; position: relative;
+  & + .item::before { content: ''; position: absolute; left: 0; height: 16px; width: 1px; background: #5a5a5a; } }
+@include tablet-down {
+  .row { position: relative; }
+  .item { position: absolute; opacity: 0; transition: opacity 0.4s; padding: 0; &::before { display: none; } }
+  .active { opacity: 1; }
+}

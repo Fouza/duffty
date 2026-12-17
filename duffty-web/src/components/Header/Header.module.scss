@@ -1,0 +1,33 @@
+@import '@styles/variables';
+.header { position: sticky; top: 0; z-index: 1030; background: $black; color: $white; transition: box-shadow 0.25s; }
+.scrolled { box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25); }
+.inner { display: flex; align-items: center; height: $header-h; gap: 24px; }
+.logo { flex-shrink: 0; }
+.nav { display: flex; gap: 46px; margin: 0 auto; align-items: center; }
+.link { color: $white; font-size: 18px; background: none; border: 0; padding: 8px 0; position: relative; cursor: pointer; letter-spacing: 0.01em;
+  &::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: $white; transform: scaleX(0); transition: transform 0.25s; transform-origin: left; }
+  &:hover::after { transform: scaleX(1); } }
+.activeLink::after { transform: scaleX(1); }
+.dropdown { position: relative;
+  &:hover .menu, &:focus-within .menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); } }
+.menu { position: absolute; top: 100%; left: 50%; transform: translate(-50%, 8px); background: $white; color: $black; min-width: 220px; padding: 12px 0; box-shadow: $shadow; opacity: 0; visibility: hidden; transition: all 0.2s;
+  a { display: block; padding: 10px 22px; font-size: 15px; &:hover { background: $paper; } } }
+.actions { display: flex; align-items: center; gap: 18px; }
+.icon { position: relative; background: none; border: 0; color: $white; padding: 4px; cursor: pointer; display: inline-flex; }
+.badge { position: absolute; top: -4px; right: -6px; background: $white; color: $black; font-size: 11px; font-weight: 700; min-width: 19px; height: 19px; border-radius: 10px; display: grid; place-items: center; padding: 0 4px; }
+.lang { margin-right: 4px; }
+.burger { display: none; }
+@media (max-width: 1199.98px) { .nav { gap: 28px; } .link { font-size: 16px; } }
+@include tablet-down {
+  .nav, .lang, .hideSm { display: none; }
+  .burger { display: inline-flex; }
+  .inner { height: 68px; gap: 10px; }
+  .logo { margin: 0 auto; }
+  .actions { gap: 10px; }
+}
+.mobile { position: fixed; top: 0; left: 0; bottom: 0; width: min(360px, 88vw); background: $black; z-index: 1050; transform: translateX(-100%); transition: transform 0.3s ease; display: flex; flex-direction: column; overflow-y: auto; }
+.mobileOpen { transform: none; }
+.mobileHead { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid #262626; }
+.mobileNav { display: flex; flex-direction: column; padding: 12px 0; flex: 1;
+  a { padding: 14px 24px; font-size: 18px; font-family: $font-display; border-bottom: 1px solid #1c1c1c; } .sub { padding-left: 40px; font-size: 16px; color: #c9c9c9; } }
+.backdrop { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.5); z-index: 1040; }

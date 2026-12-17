@@ -1,0 +1,8 @@
+@import '@styles/variables';
+.wrap { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1070; display: flex; justify-content: center; pointer-events: none; }
+.box { pointer-events: auto; background: $white; box-shadow: 0 12px 48px rgba(0, 0, 0, 0.25); padding: 24px 26px; max-width: 640px; width: 100%; animation: fadeIn 0.4s ease; }
+.title { font-size: 24px; margin: 0 0 8px; }
+.text { font-size: 13px; line-height: 1.6; color: $muted; margin-bottom: 14px; a { text-decoration: underline; color: $ink; } }
+.options { display: grid; gap: 10px; margin-bottom: 16px; }
+.option { display: flex; gap: 12px; align-items: flex-start; font-size: 13px; padding: 10px; background: $paper; cursor: pointer; input { margin-top: 3px; flex-shrink: 0; } small { color: $muted; } }
+.buttons { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; button { flex: 1 1 auto; } }

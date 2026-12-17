@@ -1,0 +1,6 @@
+@import '@styles/variables';
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; @include tablet-down { grid-template-columns: 1fr 1fr; } @include mobile { grid-template-columns: 1fr; } }
+.card { margin: 0; padding: 28px; border: 1px solid $line; display: flex; flex-direction: column; gap: 10px;
+  h3 { font-family: $font-body; font-size: 16px; font-weight: 700; margin: 4px 0 0; }
+  blockquote { margin: 0; font-family: $font-display; font-size: 21px; line-height: 1.4; flex: 1; }
+  figcaption { font-size: 13px; color: $muted; display: flex; flex-wrap: wrap; gap: 4px 0; b { color: $ink; } a { width: 100%; text-decoration: underline; text-underline-offset: 3px; } } }

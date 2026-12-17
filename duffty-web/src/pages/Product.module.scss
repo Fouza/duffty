@@ -1,0 +1,32 @@
+@import '@styles/variables';
+.gallery { display: grid; grid-template-columns: 84px 1fr; gap: 14px; position: sticky; top: calc(#{$header-h} + 20px); @include mobile { grid-template-columns: 1fr; } }
+.thumbs { display: flex; flex-direction: column; gap: 10px; button { border: 1px solid transparent; padding: 0; background: #0d0d0d; aspect-ratio: 1; cursor: pointer; opacity: 0.6; img { width: 100%; height: 100%; object-fit: cover; } } .thumbOn { border-color: $black; opacity: 1; }
+  @include mobile { flex-direction: row; order: 2; button { width: 64px; } } }
+.main { position: relative; background: #0d0d0d; aspect-ratio: 1 / 1; overflow: hidden; img { width: 100%; height: 100%; object-fit: cover; animation: fadeIn 0.4s; } }
+.arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, 0.9); display: grid; place-items: center; cursor: pointer; }
+.prev { left: 14px; } .next { right: 14px; }
+.badge { position: absolute; top: 16px; left: 16px; background: $white; font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; padding: 6px 10px; }
+.info { padding-bottom: 20px; }
+.brand { @include eyebrow; font-size: 11px; color: $muted; }
+.title { font-size: clamp(44px, 5vw, 64px); text-transform: uppercase; margin: 8px 0 4px; }
+.sub { color: $muted; font-size: 15px; }
+.rating { display: inline-flex; gap: 8px; align-items: center; margin-top: 12px; font-size: 13px; color: $muted; &:hover span { text-decoration: underline; } }
+.short { margin: 18px 0 20px; font-size: 16px; line-height: 1.65; }
+.price { display: flex; align-items: baseline; gap: 12px; span { font-size: 30px; font-weight: 700; } s { color: $muted; font-size: 18px; } em { font-style: normal; background: $black; color: $white; font-size: 12px; font-weight: 700; padding: 3px 8px; } }
+.tax { font-size: 12px; color: $muted; margin-top: 4px; a { text-decoration: underline; } }
+.label { font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; margin: 26px 0 10px; }
+.sizes { display: flex; gap: 10px; flex-wrap: wrap;
+  button { border: 1px solid $line; background: $white; padding: 12px 18px; min-width: 96px; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; transition: border-color 0.2s; b { font-size: 15px; } small { color: $muted; font-size: 12px; } &:hover { border-color: $black; } }
+  .sizeOn { border-color: $black; box-shadow: inset 0 0 0 1px $black; }
+  .sizeOut { opacity: 0.45; b { text-decoration: line-through; } } }
+.buy { display: flex; gap: 10px; margin-top: 24px; }
+.qty { display: inline-flex; align-items: center; border: 1px solid $line; button { background: none; border: 0; width: 40px; height: 100%; cursor: pointer; display: grid; place-items: center; } span { min-width: 28px; text-align: center; } }
+.add { flex: 1; padding: 17px; font-size: 14px; }
+.wish { width: 56px; border: 1px solid $line; background: $white; cursor: pointer; display: grid; place-items: center; &:hover { border-color: $black; } }
+.wished svg { fill: $black; }
+.stock { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 13px; margin: 14px 0 20px; span { display: inline-flex; gap: 6px; align-items: center; } }
+.ok { color: $success; } .low { color: #b5651d; }
+.trust { list-style: none; padding: 18px 0; margin: 0 0 16px; border-top: 1px solid $line; border-bottom: 1px solid $line; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 13px; li { display: flex; gap: 10px; align-items: center; } }
+.stickyBar { position: fixed; left: 0; right: 0; bottom: 0; background: $white; box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.1); padding: 10px 0; z-index: 1025; transform: translateY(110%); transition: transform 0.3s;
+  img { width: 48px; height: 48px; object-fit: cover; } b { font-size: 14px; text-transform: uppercase; } }
+.stickyOn { transform: none; }

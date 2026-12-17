@@ -1,0 +1,3 @@
+@import '@styles/variables';
+.inline { display: flex; gap: 2px; button { background: none; border: 0; color: inherit; opacity: 0.55; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; padding: 4px 5px; cursor: pointer; &:hover { opacity: 1; } } .on { opacity: 1; border-bottom: 1px solid currentColor; } }
+.select { width: auto; background-color: transparent; color: inherit; border-color: #444; padding: 6px 32px 6px 10px; }

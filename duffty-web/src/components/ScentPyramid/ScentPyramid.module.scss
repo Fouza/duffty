@@ -1,0 +1,6 @@
+@import '@styles/variables';
+.pyramid { display: flex; flex-direction: column; gap: 10px; }
+.level { display: flex; justify-content: center; }
+.bar { background: $paper; padding: 16px 20px; text-align: center; @include mobile { width: 100% !important; } }
+.head { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; align-items: center; font-size: 13px; b { letter-spacing: 0.15em; text-transform: uppercase; font-size: 12px; } span { color: $muted; display: inline-flex; gap: 4px; align-items: center; } }
+.notes { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; span { background: $white; border: 1px solid $line; padding: 5px 12px; font-family: $font-display; font-size: 18px; } }

@@ -1,0 +1,46 @@
+{
+  "name": "duffty-api",
+  "version": "1.0.0",
+  "description": "API for the Duffty Parfums shop and back office",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/index.js",
+    "dev:scheduler": "node --env-file=.env --watch src/scheduler/index.js",
+    "start": "node src/index.js",
+    "scheduler": "node src/scheduler/index.js",
+    "seed": "node --env-file=.env src/scripts/seed.js",
+    "seed:prod": "node src/scripts/seed.js",
+    "create-admin": "node --env-file=.env src/scripts/createAdmin.js",
+    "test": "vitest run",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
+    "cron": "^4.4.2",
+    "dayjs": "^1.11.23",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.11",
+    "morgan": "^1.12.1",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.2",
+    "sharp": "^0.35.6",
+    "socket.io": "^4.8.4",
+    "stripe": "^23.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.1",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}

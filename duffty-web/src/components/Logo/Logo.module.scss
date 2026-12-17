@@ -1,0 +1,9 @@
+@import '@styles/variables';
+.logo { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; }
+.name { font-family: $font-display; font-weight: 600; letter-spacing: 0.04em; }
+.sub { font-family: $font-body; font-weight: 500; letter-spacing: 0.72em; margin-right: -0.72em; }
+.light { color: $white; } .dark { color: $black; }
+.md .name { font-size: 40px; } .md .sub { font-size: 11px; margin-top: 6px; }
+.sm .name { font-size: 28px; } .sm .sub { font-size: 8px; margin-top: 4px; }
+.lg .name { font-size: 64px; } .lg .sub { font-size: 16px; margin-top: 10px; }
+@include mobile { .md .name { font-size: 28px; } .md .sub { font-size: 8px; margin-top: 4px; } }

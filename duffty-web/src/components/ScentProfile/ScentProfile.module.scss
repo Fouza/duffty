@@ -1,0 +1,6 @@
+@import '@styles/variables';
+.profile { display: grid; gap: 18px; }
+.label { font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 6px; }
+.scale { display: grid; grid-template-columns: 90px 1fr 90px; align-items: center; gap: 14px; font-size: 13px; color: $muted; span:last-child { text-align: right; } }
+.track { position: relative; height: 2px; background: $line; }
+.dot { position: absolute; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: $black; transform: translate(-50%, -50%); box-shadow: 0 0 0 4px $white; }

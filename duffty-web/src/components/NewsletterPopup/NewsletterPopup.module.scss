@@ -1,0 +1,7 @@
+@import '@styles/variables';
+.overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.6); z-index: 1065; display: grid; place-items: center; padding: 16px; animation: fadeIn 0.3s; }
+.modal { position: relative; background: $white; display: flex; max-width: 760px; width: 100%; min-height: 380px; }
+.img { flex: 0 0 42%; background: #0d0d0d center/cover; @include mobile { display: none; } }
+.body { padding: 40px 34px; text-align: center; display: flex; flex-direction: column; justify-content: center;
+  h2 { font-size: 36px; margin: 10px 0 10px; } p { color: $muted; font-size: 14px; } }
+.x { position: absolute; top: 10px; right: 10px; background: none; border: 0; cursor: pointer; z-index: 1; }
